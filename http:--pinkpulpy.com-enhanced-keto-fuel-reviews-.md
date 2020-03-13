@@ -1,0 +1,3 @@
+It's flawlessly nice to do cardio on the times you weight train but there is one body component that aerobic needs to be worked around: legs. If you train your leg [Enhanced keto Fuel](http://pinkpulpy.com/enhanced-keto-fuel-reviews/) with heavy weights you know how especially hard it's miles simply to stroll from the fitness center in your vehicle after an intense leg workout. 
+
+[http://pinkpulpy.com/enhanced-keto-fuel-reviews/](http://pinkpulpy.com/enhanced-keto-fuel-reviews/)
